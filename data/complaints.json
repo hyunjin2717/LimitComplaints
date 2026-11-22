@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-11-21T14:31:46.555067+00:00",
-    "total_posts_analyzed": 13028,
-    "total_complaints": 3988
+    "last_updated": "2026-11-22T14:25:16.729833+00:00",
+    "total_posts_analyzed": 13043,
+    "total_complaints": 3995
   },
   "posts": {
     "1sg1yvw": {
@@ -48712,6 +48712,92 @@
       ],
       "complaint_score": 5,
       "fetched_date": "2026-11-20"
+    },
+    "1y0yf35": {
+      "title": "Opus 5.5 and the extremely short usage limit lately...(Weekly usage completely vanished on thursday). On Pro plan.",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795164141,
+      "score": 65,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y0yf35/opus_55_and_the_extremely_short_usage_limit/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 5,
+      "fetched_date": "2026-11-22"
+    },
+    "1y0kjsd": {
+      "title": "I built a tool with Claude Code that carries on a Claude Code session on my next account when I hit a usage limit",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795121639,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y0kjsd/i_built_a_tool_with_claude_code_that_carries_on_a/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-11-22"
+    },
+    "1y0c10l": {
+      "title": "Does a new chat inside a Project read my other chats in that Project and eat into my usage limit?",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795101755,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y0c10l/does_a_new_chat_inside_a_project_read_my_other/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 7,
+      "fetched_date": "2026-11-22"
+    },
+    "1y02ivs": {
+      "title": "I kept losing context when Claude Code hit its usage limit, so I built a way to resume the same task in another agent",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795069813,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y02ivs/i_kept_losing_context_when_claude_code_hit_its/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-11-22"
+    },
+    "1xxpo86": {
+      "title": "What I do when I hit the Claude usage limit mid-task",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1794836604,
+      "score": 0,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1xxpo86/what_i_do_when_i_hit_the_claude_usage_limit/",
+      "models": [
+        "claude",
+        "gemini",
+        "codex"
+      ],
+      "complaint_score": 6,
+      "fetched_date": "2026-11-22"
+    },
+    "1y24g9i": {
+      "title": "Fix: temporary rate limit, navigation ladder missing, loading older messages, and search functionality.",
+      "subreddit": "OpenAI",
+      "created_utc": 1795287125,
+      "score": 1,
+      "url": "https://reddit.com/r/OpenAI/comments/1y24g9i/fix_temporary_rate_limit_navigation_ladder/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-11-22"
+    },
+    "1xxjl2g": {
+      "title": "F* openai for your fucking rate limit on my chats! goes full trial",
+      "subreddit": "OpenAI",
+      "created_utc": 1794815475,
+      "score": 1,
+      "url": "https://reddit.com/r/OpenAI/comments/1xxjl2g/f_openai_for_your_fucking_rate_limit_on_my_chats/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-11-22"
     }
   }
 }
