@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-11-22T14:25:16.729833+00:00",
-    "total_posts_analyzed": 13043,
-    "total_complaints": 3995
+    "last_updated": "2026-11-23T17:48:44.669637+00:00",
+    "total_posts_analyzed": 13045,
+    "total_complaints": 3997
   },
   "posts": {
     "1sg1yvw": {
@@ -48798,6 +48798,31 @@
       ],
       "complaint_score": 4,
       "fetched_date": "2026-11-22"
+    },
+    "1y05nz4": {
+      "title": "Gemini had felt slow lately, older models are disappearing one by one, and some paid users are locked out of new ones. From what's been surfacing, those problems trace back to a single cause.",
+      "subreddit": "google_antigravity",
+      "created_utc": 1795082303,
+      "score": 0,
+      "url": "https://reddit.com/r/google_antigravity/comments/1y05nz4/gemini_had_felt_slow_lately_older_models_are/",
+      "models": [
+        "claude",
+        "gemini"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-11-23"
+    },
+    "1xywnc4": {
+      "title": "Google is handing out Plus, Pro, and Ultra accounts like candy while real paying customers get ripped off",
+      "subreddit": "google_antigravity",
+      "created_utc": 1794950501,
+      "score": 0,
+      "url": "https://reddit.com/r/google_antigravity/comments/1xywnc4/google_is_handing_out_plus_pro_and_ultra_accounts/",
+      "models": [
+        "gemini"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-11-23"
     }
   }
 }
