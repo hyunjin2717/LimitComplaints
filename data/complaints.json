@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-11-24T17:20:17.054487+00:00",
-    "total_posts_analyzed": 13049,
-    "total_complaints": 4000
+    "last_updated": "2026-11-25T17:04:21.346120+00:00",
+    "total_posts_analyzed": 13054,
+    "total_complaints": 4003
   },
   "posts": {
     "1sg1yvw": {
@@ -48860,6 +48860,42 @@
       ],
       "complaint_score": 7,
       "fetched_date": "2026-11-24"
+    },
+    "1y4l9dj": {
+      "title": "Do rate limit resets disappear when you change plans?",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795545950,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y4l9dj/do_rate_limit_resets_disappear_when_you_change/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-11-25"
+    },
+    "1y4m05a": {
+      "title": "Anthropic throttling the $100 plan 5h-limit usage",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795547692,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y4m05a/anthropic_throttling_the_100_plan_5hlimit_usage/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-11-25"
+    },
+    "1y2z9ak": {
+      "title": "VS Code extension: see how much of your 5h limit each Claude Code chat uses",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795379745,
+      "score": 0,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y2z9ak/vs_code_extension_see_how_much_of_your_5h_limit/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-11-25"
     }
   }
 }
