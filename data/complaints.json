@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-11-25T17:04:21.346120+00:00",
-    "total_posts_analyzed": 13054,
-    "total_complaints": 4003
+    "last_updated": "2026-11-26T16:43:56.920296+00:00",
+    "total_posts_analyzed": 13066,
+    "total_complaints": 4013
   },
   "posts": {
     "1sg1yvw": {
@@ -48896,6 +48896,131 @@
       ],
       "complaint_score": 3,
       "fetched_date": "2026-11-25"
+    },
+    "1y21vat": {
+      "title": "I compared the old vs. Dec 7 Claude Certified Architect (CCAR-P) public exam guides side by side - here is what actually changes",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795280582,
+      "score": 3,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y21vat/i_compared_the_old_vs_dec_7_claude_certified/",
+      "models": [
+        "claude",
+        "gemini"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-11-26"
+    },
+    "1y3f06z": {
+      "title": "Ethical agent browser for Claude: lost cause?",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795429957,
+      "score": 2,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y3f06z/ethical_agent_browser_for_claude_lost_cause/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-11-26"
+    },
+    "1y3qdbn": {
+      "title": "Claude Code vs Codex: Better UI/UX With Similar Weekly Quota Usage?",
+      "subreddit": "ClaudeCode",
+      "created_utc": 1795459289,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeCode/comments/1y3qdbn/claude_code_vs_codex_better_uiux_with_similar/",
+      "models": [
+        "claude",
+        "codex"
+      ],
+      "complaint_score": 7,
+      "fetched_date": "2026-11-26"
+    },
+    "1y3q8p3": {
+      "title": "Claude Code vs Codex: Better UI/UX With Similar Weekly Quota Usage?",
+      "subreddit": "ClaudeCode",
+      "created_utc": 1795459013,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeCode/comments/1y3q8p3/claude_code_vs_codex_better_uiux_with_similar/",
+      "models": [
+        "claude",
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-11-26"
+    },
+    "1y5ywg5": {
+      "title": "somebody help me",
+      "subreddit": "codex",
+      "created_utc": 1795692205,
+      "score": 9,
+      "url": "https://reddit.com/r/codex/comments/1y5ywg5/somebody_help_me/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-11-26"
+    },
+    "1y4jy3c": {
+      "title": "Suggestion: 50% rollover for unused weekly Codex quota",
+      "subreddit": "codex",
+      "created_utc": 1795542933,
+      "score": 9,
+      "url": "https://reddit.com/r/codex/comments/1y4jy3c/suggestion_50_rollover_for_unused_weekly_codex/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 7,
+      "fetched_date": "2026-11-26"
+    },
+    "1y4g24c": {
+      "title": "Dug into Codex's local SQLite logs: 17-min capacity lockouts and 516-token reasoning cutoffs",
+      "subreddit": "codex",
+      "created_utc": 1795533942,
+      "score": 6,
+      "url": "https://reddit.com/r/codex/comments/1y4g24c/dug_into_codexs_local_sqlite_logs_17min_capacity/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-11-26"
+    },
+    "1y3q88t": {
+      "title": "Claude Code vs Codex: Better UI/UX With Similar Weekly Quota Usage?",
+      "subreddit": "codex",
+      "created_utc": 1795458983,
+      "score": 0,
+      "url": "https://reddit.com/r/codex/comments/1y3q88t/claude_code_vs_codex_better_uiux_with_similar/",
+      "models": [
+        "claude",
+        "codex"
+      ],
+      "complaint_score": 7,
+      "fetched_date": "2026-11-26"
+    },
+    "1y1szb4": {
+      "title": "[ Removed by moderator ]",
+      "subreddit": "codex",
+      "created_utc": 1795253196,
+      "score": 7,
+      "url": "https://reddit.com/r/codex/comments/1y1szb4/removed_by_moderator/",
+      "models": [
+        "gemini",
+        "codex"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-11-26"
+    },
+    "1y4rghy": {
+      "title": "PSA: Gemini 4 Models Returning 429 Rate Limit is Happening Everywhere (not your account's fault)",
+      "subreddit": "singularity",
+      "created_utc": 1795560948,
+      "score": 3,
+      "url": "https://reddit.com/r/singularity/comments/1y4rghy/psa_gemini_4_models_returning_429_rate_limit_is/",
+      "models": [
+        "gemini"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-11-26"
     }
   }
 }
