@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-11-26T16:43:56.920296+00:00",
-    "total_posts_analyzed": 13066,
-    "total_complaints": 4013
+    "last_updated": "2026-11-27T16:28:59.845528+00:00",
+    "total_posts_analyzed": 13073,
+    "total_complaints": 4015
   },
   "posts": {
     "1sg1yvw": {
@@ -49021,6 +49021,31 @@
       ],
       "complaint_score": 4,
       "fetched_date": "2026-11-26"
+    },
+    "1y50f9y": {
+      "title": "Is usage quota nuked?",
+      "subreddit": "ClaudeCode",
+      "created_utc": 1795588553,
+      "score": 7,
+      "url": "https://reddit.com/r/ClaudeCode/comments/1y50f9y/is_usage_quota_nuked/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 8,
+      "fetched_date": "2026-11-27"
+    },
+    "1y3g87t": {
+      "title": "I built (well, Claude built) an open-source Linux/Android app to approve Claude Code permissions and switch accounts by quota",
+      "subreddit": "ClaudeCode",
+      "created_utc": 1795434295,
+      "score": 2,
+      "url": "https://reddit.com/r/ClaudeCode/comments/1y3g87t/i_built_well_claude_built_an_opensource/",
+      "models": [
+        "claude",
+        "codex"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-11-27"
     }
   }
 }
