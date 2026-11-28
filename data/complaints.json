@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-11-27T16:28:59.845528+00:00",
-    "total_posts_analyzed": 13073,
-    "total_complaints": 4015
+    "last_updated": "2026-11-28T15:21:49.000543+00:00",
+    "total_posts_analyzed": 13099,
+    "total_complaints": 4028
   },
   "posts": {
     "1sg1yvw": {
@@ -49046,6 +49046,166 @@
       ],
       "complaint_score": 3,
       "fetched_date": "2026-11-27"
+    },
+    "1y7dhi1": {
+      "title": "Solo Dev, using Claude AI to build a game on very low-power devices",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795841665,
+      "score": 30,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y7dhi1/solo_dev_using_claude_ai_to_build_a_game_on_very/",
+      "models": [
+        "claude",
+        "gemini"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-11-28"
+    },
+    "1y76ya8": {
+      "title": "Why is Claude Code's cache TTL so short?",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795821369,
+      "score": 0,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y76ya8/why_is_claude_codes_cache_ttl_so_short/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 5,
+      "fetched_date": "2026-11-28"
+    },
+    "1y6qht8": {
+      "title": "Claude desktop 8 broke my UI+ add-on, so I rebuilt it as a Claude Code mod",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795776963,
+      "score": 27,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y6qht8/claude_desktop_8_broke_my_ui_addon_so_i_rebuilt/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 5,
+      "fetched_date": "2026-11-28"
+    },
+    "1y6i3ir": {
+      "title": "My Claude quota suddenly drained to zero, and I haven't done a single thing.",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795746819,
+      "score": 3,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y6i3ir/my_claude_quota_suddenly_drained_to_zero_and_i/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-11-28"
+    },
+    "1y6csb2": {
+      "title": "Haven’t used my Tokens this week, I’ve got 8 hours to burn through my Fable tokens",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795730051,
+      "score": 28,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y6csb2/havent_used_my_tokens_this_week_ive_got_8_hours/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-11-28"
+    },
+    "1y5egwl": {
+      "title": "Team plan admins: is there any way to see each member's % of their subscription usage limit?",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795630384,
+      "score": 4,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y5egwl/team_plan_admins_is_there_any_way_to_see_each/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 5,
+      "fetched_date": "2026-11-28"
+    },
+    "1y50f53": {
+      "title": "Accidentaly nuking my usage limit in 1 hour on ultra plan",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795588536,
+      "score": 0,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y50f53/accidentaly_nuking_my_usage_limit_in_1_hour_on/",
+      "models": [
+        "gemini"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-11-28"
+    },
+    "1y4wdfy": {
+      "title": "I built a tmux panel to keep track of a dozen Claude Code sessions across two accounts (and built most of it inside itself)",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795575130,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y4wdfy/i_built_a_tmux_panel_to_keep_track_of_a_dozen/",
+      "models": [
+        "claude",
+        "gemini",
+        "codex"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-11-28"
+    },
+    "1y4luu4": {
+      "title": "Best way to Save Tokens for Roblox Development",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795547349,
+      "score": 2,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y4luu4/best_way_to_save_tokens_for_roblox_development/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-11-28"
+    },
+    "1y26pac": {
+      "title": "I made Claude Code's \"done\" mean something: a browser has to watch the fix work first",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795292940,
+      "score": 2,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y26pac/i_made_claude_codes_done_mean_something_a_browser/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-11-28"
+    },
+    "1y24xhx": {
+      "title": "Multiple Claude Accounts on the Same Project",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795288324,
+      "score": 4,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y24xhx/multiple_claude_accounts_on_the_same_project/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-11-28"
+    },
+    "1y21q5b": {
+      "title": "left Claude working alone for 5 hours: 13 tasks merged, about 6% of my weekly",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795280244,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y21q5b/left_claude_working_alone_for_5_hours_13_tasks/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-11-28"
+    },
+    "1y2q1v8": {
+      "title": "We measured why multi-agent setups drain your 5-hour Claude quota in 2 tickets (84,947 tokens/loop) — and open-sourced a harness that cuts it to 724 tokens",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795356172,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y2q1v8/we_measured_why_multiagent_setups_drain_your/",
+      "models": [
+        "claude",
+        "gemini"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-11-28"
     }
   }
 }
