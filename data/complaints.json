@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-11-28T15:21:49.000543+00:00",
-    "total_posts_analyzed": 13099,
-    "total_complaints": 4028
+    "last_updated": "2026-11-29T15:23:28.282373+00:00",
+    "total_posts_analyzed": 13107,
+    "total_complaints": 4032
   },
   "posts": {
     "1sg1yvw": {
@@ -49206,6 +49206,54 @@
       ],
       "complaint_score": 4,
       "fetched_date": "2026-11-28"
+    },
+    "1y8gh0r": {
+      "title": "I built a Claude Code skill that keeps a task running for days, straight through every usage-limit reset",
+      "subreddit": "ClaudeCode",
+      "created_utc": 1795963927,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeCode/comments/1y8gh0r/i_built_a_claude_code_skill_that_keeps_a_task/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 6,
+      "fetched_date": "2026-11-29"
+    },
+    "1y5e1n8": {
+      "title": "I reached my 5 hour usage limit, now I can’t do nothing",
+      "subreddit": "ClaudeCode",
+      "created_utc": 1795629415,
+      "score": 0,
+      "url": "https://reddit.com/r/ClaudeCode/comments/1y5e1n8/i_reached_my_5_hour_usage_limit_now_i_cant_do/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 6,
+      "fetched_date": "2026-11-29"
+    },
+    "1y5dmjm": {
+      "title": "I measured how the Pro usage limit weighs each kind of token, then replayed 789 sessions to find the cheapest auto-compact window",
+      "subreddit": "ClaudeCode",
+      "created_utc": 1795628458,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeCode/comments/1y5dmjm/i_measured_how_the_pro_usage_limit_weighs_each/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-11-29"
+    },
+    "1y4lze0": {
+      "title": "Anthropic throttling the $100 plan 5h-limit usage",
+      "subreddit": "ClaudeCode",
+      "created_utc": 1795547645,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeCode/comments/1y4lze0/anthropic_throttling_the_100_plan_5hlimit_usage/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-11-29"
     }
   }
 }
