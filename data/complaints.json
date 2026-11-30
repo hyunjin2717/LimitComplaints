@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-11-29T15:23:28.282373+00:00",
-    "total_posts_analyzed": 13107,
-    "total_complaints": 4032
+    "last_updated": "2026-11-30T18:51:51.303745+00:00",
+    "total_posts_analyzed": 13134,
+    "total_complaints": 4043
   },
   "posts": {
     "1sg1yvw": {
@@ -49254,6 +49254,143 @@
       ],
       "complaint_score": 3,
       "fetched_date": "2026-11-29"
+    },
+    "1y8nm2z": {
+      "title": "Tried Codex after using claude for 3 months",
+      "subreddit": "ChatGPT",
+      "created_utc": 1795981632,
+      "score": 11,
+      "url": "https://reddit.com/r/ChatGPT/comments/1y8nm2z/tried_codex_after_using_claude_for_3_months/",
+      "models": [
+        "claude",
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-11-30"
+    },
+    "1y70liz": {
+      "title": "Anyone else having issues with GPT-6.2 randomly switching back to GPT-6?",
+      "subreddit": "ChatGPT",
+      "created_utc": 1795804670,
+      "score": 0,
+      "url": "https://reddit.com/r/ChatGPT/comments/1y70liz/anyone_else_having_issues_with_gpt62_randomly/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 6,
+      "fetched_date": "2026-11-30"
+    },
+    "1y6a59u": {
+      "title": "Paying a monthly subscription and not knowing how much of the product you're actually buying is Crazy.",
+      "subreddit": "ChatGPT",
+      "created_utc": 1795722663,
+      "score": 79,
+      "url": "https://reddit.com/r/ChatGPT/comments/1y6a59u/paying_a_monthly_subscription_and_not_knowing_how/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-11-30"
+    },
+    "1y5vku3": {
+      "title": "ChatGPT's weekly limits and how many 5-hour windows we actually get",
+      "subreddit": "ChatGPT",
+      "created_utc": 1795679913,
+      "score": 6,
+      "url": "https://reddit.com/r/ChatGPT/comments/1y5vku3/chatgpts_weekly_limits_and_how_many_5hour_windows/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 6,
+      "fetched_date": "2026-11-30"
+    },
+    "1y5t6in": {
+      "title": "OpenAI is offering 2x usage on ChatGPT Business until December 31 👀",
+      "subreddit": "ChatGPT",
+      "created_utc": 1795671528,
+      "score": 0,
+      "url": "https://reddit.com/r/ChatGPT/comments/1y5t6in/openai_is_offering_2x_usage_on_chatgpt_business/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-11-30"
+    },
+    "1y5jfx0": {
+      "title": "ChatGPT out here rate-limiting me when my usage limits are still mint condition”",
+      "subreddit": "ChatGPT",
+      "created_utc": 1795642422,
+      "score": 3,
+      "url": "https://reddit.com/r/ChatGPT/comments/1y5jfx0/chatgpt_out_here_ratelimiting_me_when_my_usage/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-11-30"
+    },
+    "1y5aw13": {
+      "title": "Performance and usage efficiency of GPT 6.2",
+      "subreddit": "ChatGPT",
+      "created_utc": 1795622210,
+      "score": 5,
+      "url": "https://reddit.com/r/ChatGPT/comments/1y5aw13/performance_and_usage_efficiency_of_gpt_62/",
+      "models": [
+        "gemini",
+        "codex"
+      ],
+      "complaint_score": 5,
+      "fetched_date": "2026-11-30"
+    },
+    "1y52h4g": {
+      "title": "WHY ARE THERE SO MANY DIFFERENT LIMITS",
+      "subreddit": "ChatGPT",
+      "created_utc": 1795596354,
+      "score": 16,
+      "url": "https://reddit.com/r/ChatGPT/comments/1y52h4g/why_are_there_so_many_different_limits/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-11-30"
+    },
+    "1y3b6hd": {
+      "title": "ChatGPT Plus ($20) vs Claude Pro ($20) -- Weekly Usage Limits",
+      "subreddit": "ChatGPT",
+      "created_utc": 1795415358,
+      "score": 18,
+      "url": "https://reddit.com/r/ChatGPT/comments/1y3b6hd/chatgpt_plus_20_vs_claude_pro_20_weekly_usage/",
+      "models": [
+        "claude",
+        "codex"
+      ],
+      "complaint_score": 6,
+      "fetched_date": "2026-11-30"
+    },
+    "1y39fq0": {
+      "title": "I built a free Chrome extension that shows your ChatGPT usage limits right in the chat box",
+      "subreddit": "ChatGPT",
+      "created_utc": 1795409474,
+      "score": 0,
+      "url": "https://reddit.com/r/ChatGPT/comments/1y39fq0/i_built_a_free_chrome_extension_that_shows_your/",
+      "models": [
+        "claude",
+        "codex"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-11-30"
+    },
+    "1y8n2yp": {
+      "title": "Switched to Codex after using Claude for 3 months. My thoughts:",
+      "subreddit": "codex",
+      "created_utc": 1795980307,
+      "score": 1,
+      "url": "https://reddit.com/r/codex/comments/1y8n2yp/switched_to_codex_after_using_claude_for_3_months/",
+      "models": [
+        "claude",
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-11-30"
     }
   }
 }
