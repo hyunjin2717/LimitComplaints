@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-11-30T18:51:51.303745+00:00",
-    "total_posts_analyzed": 13134,
-    "total_complaints": 4043
+    "last_updated": "2026-12-02T01:48:05.986391+00:00",
+    "total_posts_analyzed": 13141,
+    "total_complaints": 4044
   },
   "posts": {
     "1sg1yvw": {
@@ -49391,6 +49391,18 @@
       ],
       "complaint_score": 4,
       "fetched_date": "2026-11-30"
+    },
+    "1y9xplv": {
+      "title": "Claude API production puzzle - 429 rate-limit errors with most of your per-minute quota still free. Would you catch the fix?",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1796112468,
+      "score": 0,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y9xplv/claude_api_production_puzzle_429_ratelimit_errors/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 5,
+      "fetched_date": "2026-12-02"
     }
   }
 }
