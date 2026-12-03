@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-02T01:48:05.986391+00:00",
-    "total_posts_analyzed": 13141,
-    "total_complaints": 4044
+    "last_updated": "2026-12-03T06:45:17.387106+00:00",
+    "total_posts_analyzed": 13154,
+    "total_complaints": 4053
   },
   "posts": {
     "1sg1yvw": {
@@ -49403,6 +49403,118 @@
       ],
       "complaint_score": 5,
       "fetched_date": "2026-12-02"
+    },
+    "1yayum1": {
+      "title": "i made a small tool that resumes claude code / codex after the usage limit resets so overnight jobs keep going",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1796218874,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1yayum1/i_made_a_small_tool_that_resumes_claude_code/",
+      "models": [
+        "claude",
+        "codex"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-12-03"
+    },
+    "1yaubzj": {
+      "title": "Built a 1-click Chrome extension for when you hit Claude's usage limit mid-session and need to move the full chat to ChatGPT or Gemini",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1796203964,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1yaubzj/built_a_1click_chrome_extension_for_when_you_hit/",
+      "models": [
+        "claude",
+        "gemini",
+        "codex"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-12-03"
+    },
+    "1yataj9": {
+      "title": "Banked \"All Models\" limit resets can fail without resetting your usage, and Anthropic’s AI support refuses to escalate to a human",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1796200023,
+      "score": 4,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1yataj9/banked_all_models_limit_resets_can_fail_without/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-03"
+    },
+    "1yarmbw": {
+      "title": "Is claude pro worth it for claude code and its other features? How better is the daily usage limit? I want to create some automated isntagram and yt channel using it or is there any other way to automate thats for free?",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1796193877,
+      "score": 0,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1yarmbw/is_claude_pro_worth_it_for_claude_code_and_its/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-03"
+    },
+    "1yaadsl": {
+      "title": "claude-limit-watch - Predict When You'll Hit Your 5-Hour Usage Limit",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1796148318,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1yaadsl/claudelimitwatch_predict_when_youll_hit_your/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-12-03"
+    },
+    "1y9ayd7": {
+      "title": "How do you deal with hitting the usage limit mid-conversation?",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1796052594,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y9ayd7/how_do_you_deal_with_hitting_the_usage_limit/",
+      "models": [
+        "gemini",
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-03"
+    },
+    "1y8hs83": {
+      "title": "usage limit",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795967366,
+      "score": 2,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y8hs83/usage_limit/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-12-03"
+    },
+    "1y6k692": {
+      "title": "\"You're absolutely right!\" — famous last words before hitting the usage limit.",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795753809,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y6k692/youre_absolutely_right_famous_last_words_before/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-03"
+    },
+    "1y5ob91": {
+      "title": "Claude you gotta increase usage limit",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795655955,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y5ob91/claude_you_gotta_increase_usage_limit/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-12-03"
     }
   }
 }
