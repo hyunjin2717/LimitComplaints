@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-03T06:45:17.387106+00:00",
-    "total_posts_analyzed": 13154,
-    "total_complaints": 4053
+    "last_updated": "2026-12-04T14:37:17.424951+00:00",
+    "total_posts_analyzed": 13157,
+    "total_complaints": 4054
   },
   "posts": {
     "1sg1yvw": {
@@ -49515,6 +49515,18 @@
       ],
       "complaint_score": 3,
       "fetched_date": "2026-12-03"
+    },
+    "1ybm5gv": {
+      "title": "Anyone else getting rate limited often and can't even load chats?",
+      "subreddit": "OpenAI",
+      "created_utc": 1796276720,
+      "score": 1,
+      "url": "https://reddit.com/r/OpenAI/comments/1ybm5gv/anyone_else_getting_rate_limited_often_and_cant/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 7,
+      "fetched_date": "2026-12-04"
     }
   }
 }
