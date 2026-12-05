@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-04T14:37:17.424951+00:00",
-    "total_posts_analyzed": 13157,
-    "total_complaints": 4054
+    "last_updated": "2026-12-05T15:29:31.122693+00:00",
+    "total_posts_analyzed": 13166,
+    "total_complaints": 4061
   },
   "posts": {
     "1sg1yvw": {
@@ -49527,6 +49527,97 @@
       ],
       "complaint_score": 7,
       "fetched_date": "2026-12-04"
+    },
+    "1yagx6k": {
+      "title": "Built an app (Cerium) so hitting a Claude rate limit mid-task doesn't kill your thread",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1796163391,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1yagx6k/built_an_app_cerium_so_hitting_a_claude_rate/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-12-05"
+    },
+    "1ya5iy5": {
+      "title": "I built an open-source workspace to keep track of many parallel Claude Code sessions",
+      "subreddit": "ClaudeCode",
+      "created_utc": 1796137276,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeCode/comments/1ya5iy5/i_built_an_opensource_workspace_to_keep_track_of/",
+      "models": [
+        "claude",
+        "gemini",
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-05"
+    },
+    "1y8nnic": {
+      "title": "Tried Codex after using claude for 3 months",
+      "subreddit": "ClaudeCode",
+      "created_utc": 1795981733,
+      "score": 0,
+      "url": "https://reddit.com/r/ClaudeCode/comments/1y8nnic/tried_codex_after_using_claude_for_3_months/",
+      "models": [
+        "claude",
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-05"
+    },
+    "1ybujiu": {
+      "title": "$0 OpenAI-compatible API (+ web search) so you can ship free AI apps",
+      "subreddit": "OpenAI",
+      "created_utc": 1796305765,
+      "score": 0,
+      "url": "https://reddit.com/r/OpenAI/comments/1ybujiu/0_openaicompatible_api_web_search_so_you_can_ship/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-12-05"
+    },
+    "1yaotvs": {
+      "title": "Free OpenAI-Compatible AI API Key for Testing",
+      "subreddit": "vibecoding",
+      "created_utc": 1796184890,
+      "score": 1,
+      "url": "https://reddit.com/r/vibecoding/comments/1yaotvs/free_openaicompatible_ai_api_key_for_testing/",
+      "models": [
+        "gemini",
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-05"
+    },
+    "1ycrhcx": {
+      "title": "I trust Fable most, but I use Opus more. What makes you switch models?",
+      "subreddit": "vibecoding",
+      "created_utc": 1796399316,
+      "score": 1,
+      "url": "https://reddit.com/r/vibecoding/comments/1ycrhcx/i_trust_fable_most_but_i_use_opus_more_what_makes/",
+      "models": [
+        "claude",
+        "gemini"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-12-05"
+    },
+    "1ya8m9q": {
+      "title": "I built a free, open-source DECA study app that runs on your Claude subscription (no API key)",
+      "subreddit": "vibecoding",
+      "created_utc": 1796144387,
+      "score": 1,
+      "url": "https://reddit.com/r/vibecoding/comments/1ya8m9q/i_built_a_free_opensource_deca_study_app_that/",
+      "models": [
+        "claude",
+        "gemini",
+        "codex"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-12-05"
     }
   }
 }
