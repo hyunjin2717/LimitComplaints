@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-05T15:29:31.122693+00:00",
-    "total_posts_analyzed": 13166,
-    "total_complaints": 4061
+    "last_updated": "2026-12-06T15:32:00.525194+00:00",
+    "total_posts_analyzed": 13198,
+    "total_complaints": 4071
   },
   "posts": {
     "1sg1yvw": {
@@ -49618,6 +49618,127 @@
       ],
       "complaint_score": 3,
       "fetched_date": "2026-12-05"
+    },
+    "1yd1k1p": {
+      "title": "Got rate limited 20 min before a deadline again, so I built a dumb little Claude usage tracker",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1796423918,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1yd1k1p/got_rate_limited_20_min_before_a_deadline_again/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-06"
+    },
+    "1ye2mzy": {
+      "title": "On the 20x plan and hitting the weekly limit in 3-4 days. What is the best way to keep going without a second account?",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1796536591,
+      "score": 0,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1ye2mzy/on_the_20x_plan_and_hitting_the_weekly_limit_in/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 5,
+      "fetched_date": "2026-12-06"
+    },
+    "1yde67o": {
+      "title": "What actually stretched my Claude usage limits after weeks of hitting them by Thursday",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1796464436,
+      "score": 35,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1yde67o/what_actually_stretched_my_claude_usage_limits/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 7,
+      "fetched_date": "2026-12-06"
+    },
+    "1ybfqwh": {
+      "title": "Upgraded from Max to Ultra, weekly usage jumped from 13% to 70% instantly – support won't fix it",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1796257977,
+      "score": 2,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1ybfqwh/upgraded_from_max_to_ultra_weekly_usage_jumped/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 6,
+      "fetched_date": "2026-12-06"
+    },
+    "1yazj93": {
+      "title": "Teams plan weekly limit gone in ~24hrs with barely any use?? admin cant see breakdown, support useless",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1796220592,
+      "score": 0,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1yazj93/teams_plan_weekly_limit_gone_in_24hrs_with_barely/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 8,
+      "fetched_date": "2026-12-06"
+    },
+    "1yafmju": {
+      "title": "Scheduled downgrade reset my usage, and subsequent upgrade re-instated them",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1796160241,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1yafmju/scheduled_downgrade_reset_my_usage_and_subsequent/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 5,
+      "fetched_date": "2026-12-06"
+    },
+    "1y9c6io": {
+      "title": "I mapped every Claude feature into 5 groups (with which plan you need for each). Here's the cheat sheet",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1796055406,
+      "score": 4,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y9c6io/i_mapped_every_claude_feature_into_5_groups_with/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-12-06"
+    },
+    "1y924la": {
+      "title": "I tried to predict my Claude plan limit from token counts. It was off by 13 points.",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1796024135,
+      "score": 0,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y924la/i_tried_to_predict_my_claude_plan_limit_from/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-12-06"
+    },
+    "1y91ird": {
+      "title": "NotebookLM has an official MCP server now. I added it to Claude as a custom connector (no code, free plan)",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1796021919,
+      "score": 135,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y91ird/notebooklm_has_an_official_mcp_server_now_i_added/",
+      "models": [
+        "claude",
+        "gemini"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-06"
+    },
+    "1y8aimy": {
+      "title": "Fable 5.2 with no credits on Claude Pro?",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1795943907,
+      "score": 11,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1y8aimy/fable_52_with_no_credits_on_claude_pro/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-12-06"
     }
   }
 }
