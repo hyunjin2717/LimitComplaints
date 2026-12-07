@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-06T15:32:00.525194+00:00",
-    "total_posts_analyzed": 13198,
-    "total_complaints": 4071
+    "last_updated": "2026-12-07T18:55:58.384229+00:00",
+    "total_posts_analyzed": 13202,
+    "total_complaints": 4074
   },
   "posts": {
     "1sg1yvw": {
@@ -49739,6 +49739,42 @@
       ],
       "complaint_score": 3,
       "fetched_date": "2026-12-06"
+    },
+    "1yetqza": {
+      "title": "Built a Sailing/Boating game with Three.js, have a couple questions on how I can make it more performant & improving storms.",
+      "subreddit": "ClaudeCode",
+      "created_utc": 1796616999,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeCode/comments/1yetqza/built_a_sailingboating_game_with_threejs_have_a/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-07"
+    },
+    "1ydif1z": {
+      "title": "Claude Code Pro Individual gives like no usage compared to Team",
+      "subreddit": "ClaudeCode",
+      "created_utc": 1796479170,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeCode/comments/1ydif1z/claude_code_pro_individual_gives_like_no_usage/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-12-07"
+    },
+    "1yb4uds": {
+      "title": "Statusline that shows your real 5h and weekly limits, no scraping /usage",
+      "subreddit": "ClaudeCode",
+      "created_utc": 1796232648,
+      "score": 0,
+      "url": "https://reddit.com/r/ClaudeCode/comments/1yb4uds/statusline_that_shows_your_real_5h_and_weekly/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-12-07"
     }
   }
 }
