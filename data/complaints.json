@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-09T20:22:45.800634+00:00",
-    "total_posts_analyzed": 13210,
-    "total_complaints": 4082
+    "last_updated": "2026-12-10T22:16:46.652757+00:00",
+    "total_posts_analyzed": 13215,
+    "total_complaints": 4083
   },
   "posts": {
     "1sg1yvw": {
@@ -49875,6 +49875,18 @@
       ],
       "complaint_score": 3,
       "fetched_date": "2026-12-09"
+    },
+    "1yhirnp": {
+      "title": "LiveNerf checks if Claude gets nerfed after launch. I checked Epoch AI's data for whether labs ship models already throttled on Day 0 (and the per-lab numbers surprised me)",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1796909435,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1yhirnp/livenerf_checks_if_claude_gets_nerfed_after/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-12-10"
     }
   }
 }
