@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-10T22:16:46.652757+00:00",
-    "total_posts_analyzed": 13215,
-    "total_complaints": 4083
+    "last_updated": "2026-12-11T23:11:17.087232+00:00",
+    "total_posts_analyzed": 13216,
+    "total_complaints": 4084
   },
   "posts": {
     "1sg1yvw": {
@@ -49887,6 +49887,20 @@
       ],
       "complaint_score": 3,
       "fetched_date": "2026-12-10"
+    },
+    "1yf1qyn": {
+      "title": "Merging normal Chat into the Work usage limit completely ruined ChatGPT Plus",
+      "subreddit": "OpenAI",
+      "created_utc": 1796645790,
+      "score": 69,
+      "url": "https://reddit.com/r/OpenAI/comments/1yf1qyn/merging_normal_chat_into_the_work_usage_limit/",
+      "models": [
+        "claude",
+        "gemini",
+        "codex"
+      ],
+      "complaint_score": 8,
+      "fetched_date": "2026-12-11"
     }
   }
 }
