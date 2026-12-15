@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-13T21:13:50.032092+00:00",
-    "total_posts_analyzed": 13222,
-    "total_complaints": 4087
+    "last_updated": "2026-12-15T01:09:55.797138+00:00",
+    "total_posts_analyzed": 13232,
+    "total_complaints": 4094
   },
   "posts": {
     "1sg1yvw": {
@@ -49938,6 +49938,91 @@
       ],
       "complaint_score": 3,
       "fetched_date": "2026-12-13"
+    },
+    "1yfsw9h": {
+      "title": "First session of the week: How have I used more of my weekly limit than my 5h limit?",
+      "subreddit": "ClaudeCode",
+      "created_utc": 1796720798,
+      "score": 2,
+      "url": "https://reddit.com/r/ClaudeCode/comments/1yfsw9h/first_session_of_the_week_how_have_i_used_more_of/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-15"
+    },
+    "1ykgpaf": {
+      "title": "Feature Request: Quota Reservation (Token Escrow) for Scheduled Tasks",
+      "subreddit": "ClaudeCode",
+      "created_utc": 1797231918,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeCode/comments/1ykgpaf/feature_request_quota_reservation_token_escrow/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 9,
+      "fetched_date": "2026-12-15"
+    },
+    "1yit49u": {
+      "title": "I fixed a quota bug and blocked all of Claude Code",
+      "subreddit": "ClaudeCode",
+      "created_utc": 1797042659,
+      "score": 0,
+      "url": "https://reddit.com/r/ClaudeCode/comments/1yit49u/i_fixed_a_quota_bug_and_blocked_all_of_claude_code/",
+      "models": [
+        "claude",
+        "codex"
+      ],
+      "complaint_score": 7,
+      "fetched_date": "2026-12-15"
+    },
+    "1ygxyc6": {
+      "title": "Why some light Claude Code sessions burn 3x more quota (prompt-cache math + a 12-line local check)",
+      "subreddit": "ClaudeCode",
+      "created_utc": 1796842899,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeCode/comments/1ygxyc6/why_some_light_claude_code_sessions_burn_3x_more/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 6,
+      "fetched_date": "2026-12-15"
+    },
+    "1ygdzct": {
+      "title": "So now I know what my subscription gets me",
+      "subreddit": "ClaudeCode",
+      "created_utc": 1796779680,
+      "score": 18,
+      "url": "https://reddit.com/r/ClaudeCode/comments/1ygdzct/so_now_i_know_what_my_subscription_gets_me/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-15"
+    },
+    "1yg6czd": {
+      "title": "Anybody else hitting their 5 hour quota at a different rate since today?",
+      "subreddit": "ClaudeCode",
+      "created_utc": 1796758946,
+      "score": 5,
+      "url": "https://reddit.com/r/ClaudeCode/comments/1yg6czd/anybody_else_hitting_their_5_hour_quota_at_a/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-15"
+    },
+    "1yiaes1": {
+      "title": "The stuff Cursor won't warn you about before you deploy (almost learned the hard way on an OpenAI route)",
+      "subreddit": "vibecoding",
+      "created_utc": 1796992362,
+      "score": 0,
+      "url": "https://reddit.com/r/vibecoding/comments/1yiaes1/the_stuff_cursor_wont_warn_you_about_before_you/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-15"
     }
   }
 }
