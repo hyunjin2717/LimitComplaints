@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-16T17:00:38.649280+00:00",
-    "total_posts_analyzed": 13234,
-    "total_complaints": 4094
+    "last_updated": "2026-12-17T12:47:15.006351+00:00",
+    "total_posts_analyzed": 13244,
+    "total_complaints": 4102
   },
   "posts": {
     "1sg1yvw": {
@@ -50023,6 +50023,103 @@
       ],
       "complaint_score": 4,
       "fetched_date": "2026-12-15"
+    },
+    "1ymjc4c": {
+      "title": "How do I check Claude Team usage limits with startup credits?",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1797451829,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1ymjc4c/how_do_i_check_claude_team_usage_limits_with/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 7,
+      "fetched_date": "2026-12-17"
+    },
+    "1yjso0p": {
+      "title": "Why do we still have to dig into Settings just to see usage limits in the Claude desktop app?",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1797160494,
+      "score": 17,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1yjso0p/why_do_we_still_have_to_dig_into_settings_just_to/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 6,
+      "fetched_date": "2026-12-17"
+    },
+    "1yhhrgr": {
+      "title": "agent-mesh: free, open-source orchestration for Claude Code across repos, with plans approved first and PRs reviewed by another vendor",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1796906389,
+      "score": 2,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1yhhrgr/agentmesh_free_opensource_orchestration_for/",
+      "models": [
+        "claude",
+        "gemini"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-12-17"
+    },
+    "1ymdgqq": {
+      "title": "Title: Has anyone noticed significantly faster usage limit consumption with GPT-6.3 Astra and GPT-6.2 Sol recently?",
+      "subreddit": "codex",
+      "created_utc": 1797437722,
+      "score": 0,
+      "url": "https://reddit.com/r/codex/comments/1ymdgqq/title_has_anyone_noticed_significantly_faster/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-17"
+    },
+    "1ylnkyj": {
+      "title": "Work x chat usage limit is joint now.",
+      "subreddit": "codex",
+      "created_utc": 1797359515,
+      "score": 1,
+      "url": "https://reddit.com/r/codex/comments/1ylnkyj/work_x_chat_usage_limit_is_joint_now/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 6,
+      "fetched_date": "2026-12-17"
+    },
+    "1ylhv28": {
+      "title": "GPT-6.2 Sol High vs GPT-6.3 Astra Medium: Which performs better while using less of my usage limit?",
+      "subreddit": "codex",
+      "created_utc": 1797345616,
+      "score": 6,
+      "url": "https://reddit.com/r/codex/comments/1ylhv28/gpt62_sol_high_vs_gpt63_astra_medium_which/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 7,
+      "fetched_date": "2026-12-17"
+    },
+    "1yldmxk": {
+      "title": "Astra 6.3 usage limit nerfed as of today.",
+      "subreddit": "codex",
+      "created_utc": 1797332415,
+      "score": 0,
+      "url": "https://reddit.com/r/codex/comments/1yldmxk/astra_63_usage_limit_nerfed_as_of_today/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-12-17"
+    },
+    "1yjcbpg": {
+      "title": "Game development in GPT 6.3 Pus and usage limit",
+      "subreddit": "codex",
+      "created_utc": 1797105496,
+      "score": 1,
+      "url": "https://reddit.com/r/codex/comments/1yjcbpg/game_development_in_gpt_63_pus_and_usage_limit/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 7,
+      "fetched_date": "2026-12-17"
     }
   }
 }
