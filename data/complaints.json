@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-17T12:47:15.006351+00:00",
-    "total_posts_analyzed": 13244,
-    "total_complaints": 4102
+    "last_updated": "2026-12-18T12:23:44.368545+00:00",
+    "total_posts_analyzed": 13270,
+    "total_complaints": 4122
   },
   "posts": {
     "1sg1yvw": {
@@ -50120,6 +50120,247 @@
       ],
       "complaint_score": 7,
       "fetched_date": "2026-12-17"
+    },
+    "1yn2iwh": {
+      "title": "Has anyone gone from Build tier to Scale tier? I feel stuck in a bugged loop",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1797513655,
+      "score": 2,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1yn2iwh/has_anyone_gone_from_build_tier_to_scale_tier_i/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-18"
+    },
+    "1yn12pl": {
+      "title": "I kept hitting my 5-hour limit mid-task, so I built an always-on-top usage widget for Claude Code (free, open source)",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1797509042,
+      "score": 0,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1yn12pl/i_kept_hitting_my_5hour_limit_midtask_so_i_built/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 8,
+      "fetched_date": "2026-12-18"
+    },
+    "1yk4vj0": {
+      "title": "\"Could not read your GitHub contributions\" on Claude for Open Source: it's GitHub GraphQL RESOURCE_LIMITS_EXCEEDED, not your account (repro + 1-line fix)",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1797194898,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1yk4vj0/could_not_read_your_github_contributions_on/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-18"
+    },
+    "1yjt2l1": {
+      "title": "Widespread SMS 2FA Lockout Affecting Paid Claude Subscribers Worldwide & Unresponsive Support",
+      "subreddit": "ClaudeAI",
+      "created_utc": 1797162037,
+      "score": 7,
+      "url": "https://reddit.com/r/ClaudeAI/comments/1yjt2l1/widespread_sms_2fa_lockout_affecting_paid_claude/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-18"
+    },
+    "1yn8iar": {
+      "title": "First time ever hitting usage limit, and I'm only 2 hours into my work day. This is insane.",
+      "subreddit": "ChatGPT",
+      "created_utc": 1797528963,
+      "score": 1,
+      "url": "https://reddit.com/r/ChatGPT/comments/1yn8iar/first_time_ever_hitting_usage_limit_and_im_only_2/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 6,
+      "fetched_date": "2026-12-18"
+    },
+    "1ymv5y8": {
+      "title": "Chatgpt changed their usage limit",
+      "subreddit": "ChatGPT",
+      "created_utc": 1797486359,
+      "score": 1,
+      "url": "https://reddit.com/r/ChatGPT/comments/1ymv5y8/chatgpt_changed_their_usage_limit/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-12-18"
+    },
+    "1ymuaih": {
+      "title": "On a pro 100 plan.  But for the first time since the beginning, usage over within 2 days of the weekly limit!",
+      "subreddit": "ChatGPT",
+      "created_utc": 1797483421,
+      "score": 1,
+      "url": "https://reddit.com/r/ChatGPT/comments/1ymuaih/on_a_pro_100_plan_but_for_the_first_time_since/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-18"
+    },
+    "1ymr2ox": {
+      "title": "The main feedback thread on OpenAI's forum now has it's own usage limit 🤣 (1 hour wait between posts per person)",
+      "subreddit": "ChatGPT",
+      "created_utc": 1797473074,
+      "score": 23,
+      "url": "https://reddit.com/r/ChatGPT/comments/1ymr2ox/the_main_feedback_thread_on_openais_forum_now_has/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-12-18"
+    },
+    "1ymme2k": {
+      "title": "Is the recent usage limit an error? For the first time ever I had to stop a project on something i've been working on for months now.",
+      "subreddit": "ChatGPT",
+      "created_utc": 1797459723,
+      "score": 11,
+      "url": "https://reddit.com/r/ChatGPT/comments/1ymme2k/is_the_recent_usage_limit_an_error_for_the_first/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-18"
+    },
+    "1ymlg14": {
+      "title": "How are y'all hitting the Plus usage limit?",
+      "subreddit": "ChatGPT",
+      "created_utc": 1797457245,
+      "score": 1,
+      "url": "https://reddit.com/r/ChatGPT/comments/1ymlg14/how_are_yall_hitting_the_plus_usage_limit/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-18"
+    },
+    "1ym87r9": {
+      "title": "Plus usage limit BLOCKS the ENTIRE WEB APP (Android still lets me use other Instant models) — anyone else?",
+      "subreddit": "ChatGPT",
+      "created_utc": 1797423322,
+      "score": 7,
+      "url": "https://reddit.com/r/ChatGPT/comments/1ym87r9/plus_usage_limit_blocks_the_entire_web_app/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 5,
+      "fetched_date": "2026-12-18"
+    },
+    "1yll4vm": {
+      "title": "Any real comparison usage limit between 5-hour vs 500 credits?",
+      "subreddit": "ChatGPT",
+      "created_utc": 1797353717,
+      "score": 1,
+      "url": "https://reddit.com/r/ChatGPT/comments/1yll4vm/any_real_comparison_usage_limit_between_5hour_vs/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-18"
+    },
+    "1yl5y27": {
+      "title": "Generating 8 images consumed 70% of my 5-hour usage limit.",
+      "subreddit": "ChatGPT",
+      "created_utc": 1797304002,
+      "score": 48,
+      "url": "https://reddit.com/r/ChatGPT/comments/1yl5y27/generating_8_images_consumed_70_of_my_5hour_usage/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-12-18"
+    },
+    "1yl5sh5": {
+      "title": "ChatGPT Plus: Generating just 8 images consumed 70% of my 5-hour usage limit. How is this reasonable?",
+      "subreddit": "ChatGPT",
+      "created_utc": 1797303550,
+      "score": 1,
+      "url": "https://reddit.com/r/ChatGPT/comments/1yl5sh5/chatgpt_plus_generating_just_8_images_consumed_70/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 5,
+      "fetched_date": "2026-12-18"
+    },
+    "1yl39a9": {
+      "title": "usage limit incredibly tiny?",
+      "subreddit": "ChatGPT",
+      "created_utc": 1797295950,
+      "score": 3,
+      "url": "https://reddit.com/r/ChatGPT/comments/1yl39a9/usage_limit_incredibly_tiny/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 5,
+      "fetched_date": "2026-12-18"
+    },
+    "1yn006o": {
+      "title": "only one prompt of Astra High thinking effort took 11% of 5h limit and its still pending",
+      "subreddit": "ChatGPT",
+      "created_utc": 1797505111,
+      "score": 11,
+      "url": "https://reddit.com/r/ChatGPT/comments/1yn006o/only_one_prompt_of_astra_high_thinking_effort/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-12-18"
+    },
+    "1ymgrso": {
+      "title": "Best $20 subscription?",
+      "subreddit": "vibecoding",
+      "created_utc": 1797445619,
+      "score": 73,
+      "url": "https://reddit.com/r/vibecoding/comments/1ymgrso/best_20_subscription/",
+      "models": [
+        "claude",
+        "codex"
+      ],
+      "complaint_score": 3,
+      "fetched_date": "2026-12-18"
+    },
+    "1ymyaai": {
+      "title": "exceeded retry limit, last status: 429 Too Many Requests. Try again later. If this keeps happening, check your provider's rate limits.",
+      "subreddit": "codex",
+      "created_utc": 1797498275,
+      "score": 1,
+      "url": "https://reddit.com/r/codex/comments/1ymyaai/exceeded_retry_limit_last_status_429_too_many/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-18"
+    },
+    "1yldkoe": {
+      "title": "5-hour rate limit is awful and I'm sad if anybody cares.",
+      "subreddit": "codex",
+      "created_utc": 1797332175,
+      "score": 2,
+      "url": "https://reddit.com/r/codex/comments/1yldkoe/5hour_rate_limit_is_awful_and_im_sad_if_anybody/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 6,
+      "fetched_date": "2026-12-18"
+    },
+    "1yk3lfu": {
+      "title": "Multi-surface agentic coding in Codex is awesome, until the 5-hour rate limit hits mid-diff",
+      "subreddit": "codex",
+      "created_utc": 1797191512,
+      "score": 0,
+      "url": "https://reddit.com/r/codex/comments/1yk3lfu/multisurface_agentic_coding_in_codex_is_awesome/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 6,
+      "fetched_date": "2026-12-18"
     }
   }
 }
