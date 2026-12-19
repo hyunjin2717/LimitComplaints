@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-18T12:23:44.368545+00:00",
-    "total_posts_analyzed": 13270,
-    "total_complaints": 4122
+    "last_updated": "2026-12-19T11:48:23.095906+00:00",
+    "total_posts_analyzed": 13285,
+    "total_complaints": 4130
   },
   "posts": {
     "1sg1yvw": {
@@ -50361,6 +50361,105 @@
       ],
       "complaint_score": 6,
       "fetched_date": "2026-12-18"
+    },
+    "1ylx3mz": {
+      "title": "How do you structure Claude Code workflows around the 5-hour usage limit?",
+      "subreddit": "ClaudeCode",
+      "created_utc": 1797384423,
+      "score": 1,
+      "url": "https://reddit.com/r/ClaudeCode/comments/1ylx3mz/how_do_you_structure_claude_code_workflows_around/",
+      "models": [
+        "claude"
+      ],
+      "complaint_score": 8,
+      "fetched_date": "2026-12-19"
+    },
+    "1yl6a1l": {
+      "title": "This may be basic, but it's been really useful for me: a relay that passes work from one coding agent to the next when a usage limit hits",
+      "subreddit": "ClaudeCode",
+      "created_utc": 1797305020,
+      "score": 6,
+      "url": "https://reddit.com/r/ClaudeCode/comments/1yl6a1l/this_may_be_basic_but_its_been_really_useful_for/",
+      "models": [
+        "claude",
+        "gemini",
+        "codex"
+      ],
+      "complaint_score": 7,
+      "fetched_date": "2026-12-19"
+    },
+    "1ymwtmb": {
+      "title": "Does upgrading from ChatGPT Plus to Pro immediately reset or increase the Codex weekly usage limit?",
+      "subreddit": "OpenAI",
+      "created_utc": 1797492364,
+      "score": 0,
+      "url": "https://reddit.com/r/OpenAI/comments/1ymwtmb/does_upgrading_from_chatgpt_plus_to_pro/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-19"
+    },
+    "1ym6ua1": {
+      "title": "Plus usage limit blocks the entire web app, but Android still lets me use other Instant models — anyone else?",
+      "subreddit": "OpenAI",
+      "created_utc": 1797418401,
+      "score": 3,
+      "url": "https://reddit.com/r/OpenAI/comments/1ym6ua1/plus_usage_limit_blocks_the_entire_web_app_but/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 5,
+      "fetched_date": "2026-12-19"
+    },
+    "1ym5atw": {
+      "title": "Could OpenAI's new usage limit violate EU consumer law?",
+      "subreddit": "OpenAI",
+      "created_utc": 1797412254,
+      "score": 1,
+      "url": "https://reddit.com/r/OpenAI/comments/1ym5atw/could_openais_new_usage_limit_violate_eu_consumer/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-19"
+    },
+    "1ylxx0d": {
+      "title": "Has anyone else noticed a major downgrade in ChatGPT Business since the usage limit changes?",
+      "subreddit": "OpenAI",
+      "created_utc": 1797386907,
+      "score": 1,
+      "url": "https://reddit.com/r/OpenAI/comments/1ylxx0d/has_anyone_else_noticed_a_major_downgrade_in/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-19"
+    },
+    "1yj0dl2": {
+      "title": "GPT-6.3 Astra is out, and the 3x usage limit on Plus might matter more than any of the benchmarks",
+      "subreddit": "OpenAI",
+      "created_utc": 1797069184,
+      "score": 58,
+      "url": "https://reddit.com/r/OpenAI/comments/1yj0dl2/gpt63_astra_is_out_and_the_3x_usage_limit_on_plus/",
+      "models": [
+        "codex"
+      ],
+      "complaint_score": 6,
+      "fetched_date": "2026-12-19"
+    },
+    "1yn0kx4": {
+      "title": "I gave Qwen4-35B-A3B & 6 other LLMs control of an open source video editor. I've been underestimating open-weight models.",
+      "subreddit": "LocalLLaMA",
+      "created_utc": 1797507302,
+      "score": 6,
+      "url": "https://reddit.com/r/LocalLLaMA/comments/1yn0kx4/i_gave_qwen435ba3b_6_other_llms_control_of_an/",
+      "models": [
+        "claude",
+        "codex"
+      ],
+      "complaint_score": 4,
+      "fetched_date": "2026-12-19"
     }
   }
 }
